@@ -58,13 +58,18 @@ Apply Edward Tufte's principles to design clear, honest, high-density data visua
 
 ## Key Principles Reference
 
-For detailed principles, read: `references/tufte-principles.md`
+- `references/tufte-principles.md` — core principles from *Visual Display of Quantitative Information*: lie factor, data-ink, chartjunk, small multiples, integrity.
+- `references/analytical-design.md` — extensions from *Envisioning Information*, *Visual Explanations*, and *Beautiful Evidence*: the 6 principles of analytical design, sparklines, layering & separation, micro/macro, range-frames, causality, confections. Load when designing dashboards, dense displays, sparklines, or explanatory graphics.
 
 **Quick checklist:**
 - [ ] Lie Factor ≈ 1.0 (no visual distortion)
 - [ ] Maximum data-ink ratio
 - [ ] Zero chartjunk
 - [ ] Clear labeling
-- [ ] Enables comparison
-- [ ] Reveals multiple levels of detail
+- [ ] Answers "compared to what?"
+- [ ] Shows causality or mechanism where relevant
+- [ ] Multivariate (not over-reduced)
+- [ ] Words, numbers, images integrated — not segregated
+- [ ] Reveals multiple levels of detail (micro + macro)
+- [ ] Layering: primary data dominates, secondary recedes
 - [ ] Appropriate data density
